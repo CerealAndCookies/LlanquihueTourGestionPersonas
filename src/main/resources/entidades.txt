@@ -1,0 +1,5 @@
+GUIA_TURISTICO;Frederico;Guía Turístico;1000000.0;Lago
+CHOFER;Victoria Jiménez;Chofer;1600000.0;B
+COLABORADOR_EXTERNO;Felipe Vergara;Dueño;1900000.0;Empresa Vergara
+VEHICULO;Toyota Corolla;JDKL89;20;6
+GUIA_TURISTICO;Benjamin Castro;Guía Turístico;1200000.0;Río
